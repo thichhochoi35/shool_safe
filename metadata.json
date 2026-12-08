@@ -1,0 +1,6 @@
+{
+  "name": "SchoolWatch VN — Hệ thống Cảnh báo Sớm & Giám sát Học đường",
+  "description": "Nền tảng giám sát camera thông minh, đánh giá rủi ro và xử lý cảnh báo sớm tại trường học theo Đặc tả kiến trúc v3.0 và Sổ đăng ký 182 chức năng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
